@@ -1,0 +1,93 @@
+/* ============================================================
+   STAC BUILDER — Inputs (Material 3)
+   ============================================================ */
+
+/* ── TextField wrapper ────────────────────────────────────── */
+.m3-text-field {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-family: var(--md-font);
+}
+
+/* ── Floating label ───────────────────────────────────────── */
+.m3-text-field-label {
+    font-size: var(--md-body-sm);
+    font-weight: 500;
+    color: var(--md-primary);
+    margin-bottom: 0;
+    letter-spacing: .4px;
+}
+
+/* ── Outlined variant (default) ───────────────────────────── */
+.m3-text-field-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1.5px solid var(--md-outline-variant);
+    border-radius: var(--md-radius-xs);
+    background-color: var(--md-surface);
+    padding: 10px 14px;
+    min-height: 56px;
+    font-size: var(--md-body-md);
+    color: var(--md-on-surface-variant);
+    transition: border-color var(--md-transition);
+}
+
+.m3-text-field-box.focused {
+    border-color: var(--md-primary);
+    border-width: 2px;
+    color: var(--md-on-surface);
+}
+
+/* ── Filled variant ───────────────────────────────────────── */
+.m3-text-field-box.filled {
+    background-color: var(--md-surface-variant);
+    border: none;
+    border-bottom: 1.5px solid var(--md-outline);
+    border-radius: var(--md-radius-xs) var(--md-radius-xs) 0 0;
+}
+
+/* ── Helper / Error text ──────────────────────────────────── */
+.m3-text-field-helper {
+    font-size: var(--md-body-sm);
+    color: var(--md-on-surface-variant);
+    padding: 0 16px;
+}
+
+.m3-text-field-error {
+    font-size: var(--md-body-sm);
+    color: var(--md-error);
+    padding: 0 16px;
+}
+
+/* ── Hint / placeholder text inside box ───────────────────── */
+.m3-text-hint {
+    color: var(--md-on-surface-variant);
+    font-size: var(--md-body-md);
+    opacity: .8;
+    flex: 1;
+}
+
+/* ── Dropdown menu ────────────────────────────────────────── */
+.m3-dropdown {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1.5px solid var(--md-outline-variant);
+    border-radius: var(--md-radius-xs);
+    background-color: var(--md-surface);
+    padding: 10px 14px;
+    min-height: 56px;
+    font-size: var(--md-body-md);
+    color: var(--md-on-surface-variant);
+    font-family: var(--md-font);
+    cursor: pointer;
+}
+
+.m3-dropdown-arrow {
+    color: var(--md-on-surface-variant);
+    font-size: 18px;
+}

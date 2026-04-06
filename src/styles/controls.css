@@ -1,0 +1,201 @@
+/* ============================================================
+   STAC BUILDER — Controls (Material 3)
+   Switch · Slider · CheckBox · RadioGroup · Chip
+   ============================================================ */
+
+/* ── Switch ───────────────────────────────────────────────── */
+.m3-switch {
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+    width: 52px;
+    height: 32px;
+    flex-shrink: 0;
+}
+
+.m3-switch-track {
+    width: 52px;
+    height: 32px;
+    border-radius: var(--md-radius-full);
+    background-color: var(--md-on-surface-variant);
+    transition: background-color var(--md-transition);
+    position: relative;
+}
+
+.m3-switch-track.on {
+    background-color: var(--md-primary);
+}
+
+.m3-switch-track.off {
+    background-color: #CAC4D0;
+    border: 2px solid var(--md-outline);
+}
+
+.m3-switch-thumb {
+    position: absolute;
+    top: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: var(--md-radius-full);
+    background-color: #FFFFFF;
+    box-shadow: var(--md-shadow-1);
+    transition: left var(--md-transition);
+}
+
+.m3-switch-thumb.on {
+    left: 24px;
+}
+
+.m3-switch-thumb.off {
+    left: 4px;
+    width: 16px;
+    height: 16px;
+    top: 8px;
+    background-color: var(--md-outline);
+}
+
+/* ── Slider ───────────────────────────────────────────────── */
+.m3-slider {
+    display: flex;
+    align-items: center;
+    gap: var(--md-sp-sm);
+    padding: 4px 0;
+    width: 100%;
+}
+
+.m3-slider-label {
+    font-size: var(--md-label-sm);
+    color: var(--md-on-surface-variant);
+    min-width: 20px;
+    text-align: center;
+}
+
+.m3-slider-track {
+    flex: 1;
+    height: 4px;
+    background-color: var(--md-outline-variant);
+    border-radius: var(--md-radius-full);
+    position: relative;
+}
+
+.m3-slider-active {
+    height: 4px;
+    background-color: var(--md-primary);
+    border-radius: var(--md-radius-full);
+}
+
+.m3-slider-thumb {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    border-radius: var(--md-radius-full);
+    background-color: var(--md-primary);
+    box-shadow: var(--md-shadow-1);
+}
+
+/* ── CheckBox ─────────────────────────────────────────────── */
+.m3-checkbox {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 2px;
+    border: 2px solid var(--md-outline);
+    background-color: transparent;
+    transition: background-color var(--md-transition), border-color var(--md-transition);
+    flex-shrink: 0;
+}
+
+.m3-checkbox.checked {
+    background-color: var(--md-primary);
+    border-color: var(--md-primary);
+}
+
+.m3-checkbox-check {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* ── Radio ────────────────────────────────────────────────── */
+.m3-radio {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: var(--md-radius-full);
+    border: 2px solid var(--md-outline);
+    background-color: transparent;
+    flex-shrink: 0;
+}
+
+.m3-radio.selected {
+    border-color: var(--md-primary);
+}
+
+.m3-radio-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: var(--md-radius-full);
+    background-color: var(--md-primary);
+}
+
+.m3-radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 4px;
+}
+
+.m3-radio-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: var(--md-body-md);
+    color: var(--md-on-surface);
+    font-family: var(--md-font);
+}
+
+/* ── Chip ─────────────────────────────────────────────────── */
+.m3-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 32px;
+    padding: 0 12px;
+    border-radius: var(--md-radius-sm);
+    font-size: var(--md-label-lg);
+    font-family: var(--md-font);
+    font-weight: 500;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color var(--md-transition), border-color var(--md-transition);
+}
+
+.m3-chip.outlined {
+    background-color: transparent;
+    border: 1px solid var(--md-outline-variant);
+    color: var(--md-on-surface);
+}
+
+.m3-chip.filled {
+    background-color: var(--md-surface-variant);
+    border: none;
+    color: var(--md-on-surface);
+}
+
+.m3-chip.selected {
+    background-color: var(--md-primary-container);
+    border-color: var(--md-primary-container);
+    color: var(--md-on-primary-container);
+}
+
+.m3-chip-check {
+    font-size: 14px;
+    color: var(--md-primary);
+}

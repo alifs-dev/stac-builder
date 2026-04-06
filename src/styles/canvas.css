@@ -1,0 +1,178 @@
+/* ============================================================
+   STAC BUILDER — Canvas & Builder UI (Material 3)
+   Phone frame, drop zones, selection, editor chrome
+   ============================================================ */
+
+/* ── Phone frame ──────────────────────────────────────────── */
+.m3-phone-frame {
+    width: 390px;
+    border-radius: 44px;
+    border: 10px solid #1A1A28;
+    box-shadow: 0 40px 100px rgba(0, 0, 0, .7), 0 0 0 1px #2D2D3F;
+    overflow: hidden;
+    background-color: #fff;
+    flex-shrink: 0;
+}
+
+.m3-status-bar {
+    height: 24px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    font-family: var(--md-font);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: -.2px;
+    flex-shrink: 0;
+}
+
+.m3-status-bar.dark {
+    color: #1C1B1F;
+}
+
+.m3-status-bar.light {
+    color: #FFFFFF;
+}
+
+.m3-status-bar-time {
+    font-variant-numeric: tabular-nums;
+}
+
+.m3-status-bar-notch {
+    width: 84px;
+    height: 8px;
+    background-color: #1A1A24;
+    border-radius: 4px;
+}
+
+.m3-status-icons {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    font-size: 11px;
+}
+
+.m3-screen-content {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: var(--md-surface);
+    flex: 1;
+}
+
+/* ── Drop zones ───────────────────────────────────────────── */
+.m3-drop-zone {
+    border: 1.5px dashed var(--md-outline-variant);
+    border-radius: var(--md-radius-sm);
+    padding: 8px 12px;
+    color: var(--md-on-surface-variant);
+    font-size: 11px;
+    text-align: center;
+    font-family: var(--md-font);
+    pointer-events: none;
+    transition: all var(--md-transition);
+    width: 100%;
+}
+
+.m3-drop-zone.highlighted {
+    border-color: var(--md-primary);
+    border-width: 2px;
+    color: var(--md-primary);
+    background-color: rgba(252, 96, 17, .06);
+    padding: 12px 16px;
+}
+
+.m3-drop-zone.palette {
+    border-color: rgba(252, 96, 17, .35);
+    color: var(--md-primary-light);
+    background-color: rgba(252, 96, 17, .03);
+}
+
+/* ── Widget selection overlay ────────────────────────────── */
+.m3-widget-label {
+    position: absolute;
+    top: -16px;
+    left: 0;
+    z-index: 99;
+    pointer-events: none;
+    color: #fff;
+    font-family: var(--md-font);
+    font-size: 9px;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: 3px 3px 0 0;
+    white-space: nowrap;
+    letter-spacing: .3px;
+}
+
+/* ── Builder selection box ────────────────────────────────── */
+.m3-sel-box {
+    position: relative;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: outline .1s;
+}
+
+.m3-sel-box.selected {
+    outline: 2px solid #818CF8;
+    outline-offset: 1px;
+}
+
+.m3-sel-box.drop-target {
+    outline: 2px solid var(--md-primary);
+    outline-offset: 1px;
+    background-color: rgba(252, 96, 17, .04);
+}
+
+.m3-sel-box.drop-candidate {
+    outline: 1px dashed rgba(168, 85, 247, .4);
+    outline-offset: 1px;
+}
+
+/* ── Conditional / logic widgets ─────────────────────────── */
+.m3-logic-box {
+    padding: 10px 12px;
+    border: 1.5px dashed rgba(99, 102, 241, .5);
+    border-radius: var(--md-radius-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background-color: rgba(99, 102, 241, .03);
+}
+
+.m3-logic-badge {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 600;
+    font-family: var(--md-font-mono);
+    color: #6366f1;
+    background-color: #EEF2FF;
+    padding: 2px 8px;
+    border-radius: var(--md-radius-xs);
+    align-self: flex-start;
+}
+
+/* ── Scaffold background placeHolder ─────────────────────── */
+.m3-scaffold {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 100%;
+    background-color: var(--md-surface);
+}
+
+/* ── Default fallback widget ──────────────────────────────── */
+.m3-widget-fallback {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background-color: var(--md-surface-variant);
+    border-radius: var(--md-radius-sm);
+    font-size: var(--md-body-sm);
+    color: var(--md-on-surface-variant);
+    font-family: var(--md-font);
+}

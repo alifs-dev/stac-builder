@@ -1,0 +1,93 @@
+/* ============================================================
+   STAC BUILDER — Global CSS Entry Point
+   Imports all modules + global reset + animations
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Mono:wght@400;500&display=swap');
+@import './tokens.css';
+@import './buttons.css';
+@import './inputs.css';
+@import './controls.css';
+@import './navigation.css';
+@import './cards.css';
+@import './canvas.css';
+
+/* ── Global reset ─────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: var(--md-font);
+}
+
+/* ── Scrollbars ───────────────────────────────────────────── */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #374151 transparent;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #374151;
+    border-radius: 2px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* ── Global animations ────────────────────────────────────── */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes ripple {
+    from {
+        transform: scale(0);
+        opacity: .3;
+    }
+
+    to {
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+
+/* ── Builder chrome utilities ─────────────────────────────── */
+.wbtn:hover {
+    background: #1A1A28 !important;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+select option {
+    background: #0A0A12;
+}
